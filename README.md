@@ -1,4 +1,9 @@
 # 🩺 Physician Notetaker - Medical NLP Pipeline
+# 🩺 Medical NLP Pipeline
+
+[![GitHub stars](https://img.shields.io/github/stars/shobhit0216/medical-nlp-pipeline?style=social)](https://github.com/shobhit0216/medical-nlp-pipeline/stargazers)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A comprehensive AI system for **medical transcription, NLP-based summarization, and sentiment analysis** with SOAP note generation capabilities.
 
