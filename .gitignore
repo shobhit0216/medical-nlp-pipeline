@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+*.egg-info/
+.Python
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+*.log
+.cache/
+```
+
+---
+
+## 🎯 **Recommended Repository Settings**
+
+### **Description:**
+```
+AI-powered medical transcription and NLP analysis system with sentiment analysis and SOAP note generation
+```
+
+### **Topics:**
+```
+nlp, medical, healthcare, machine-learning, python, bert, spacy, sentiment-analysis, transformers, pytorch
